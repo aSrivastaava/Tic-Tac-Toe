@@ -1,0 +1,39 @@
+.board {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.row {
+    display: flex;
+    gap: 10px;
+}
+.cell {
+    width: 60px;
+    height: 60px;
+    border: 1px solid black;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+
+.cell:hover {
+    background: #f0f0f0;
+    cursor: pointer;
+}
+
+.cell.disabled {
+    pointer-events: none;
+    background: #e0e0e0;
+    color: #a0a0a0;
+}
+
+.cell.x {
+    background: lightblue;
+    color: blue;
+}
+.cell.o {
+    background: rgb(228, 151, 151);
+    color: red;
+}
